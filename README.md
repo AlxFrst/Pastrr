@@ -297,6 +297,6 @@ If you find this project useful, please consider:
 
 **[⬆ back to top](#-pastebin-clone---modern-code-sharing-platform)**
 
-Made with ❤️ by [Your Name](https://github.com/yourusername)
+Made with ❤️ by [Alx](https://github.com/AlxFrst)
 
 </div>
